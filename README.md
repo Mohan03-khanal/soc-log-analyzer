@@ -52,7 +52,8 @@ python analyzer.py -f logs/sample.log
 ## Output
 
 - Alerts are saved in:
-```reports/report.json
+```text
+reports/report.json
 ```
 ## Purpose
 
