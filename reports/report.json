@@ -1,0 +1,52 @@
+[
+    {
+        "type": "Brute Force",
+        "ip": "192.168.1.10",
+        "details": "Brute force suspected from 192.168.1.10 (3 failed logins)"
+    },
+    {
+        "type": "Suspicious Path",
+        "ip": "192.168.1.10",
+        "details": "192.168.1.10 accessed suspicious path: /login"
+    },
+    {
+        "type": "Suspicious Path",
+        "ip": "192.168.1.10",
+        "details": "192.168.1.10 accessed suspicious path: /login"
+    },
+    {
+        "type": "Suspicious Path",
+        "ip": "192.168.1.10",
+        "details": "192.168.1.10 accessed suspicious path: /login"
+    },
+    {
+        "type": "Suspicious Path",
+        "ip": "192.168.1.10",
+        "details": "192.168.1.10 accessed suspicious path: /login"
+    },
+    {
+        "type": "Suspicious Path",
+        "ip": "10.0.0.5",
+        "details": "10.0.0.5 accessed suspicious path: /admin"
+    },
+    {
+        "type": "Suspicious Path",
+        "ip": "10.0.0.5",
+        "details": "10.0.0.5 accessed suspicious path: /admin"
+    },
+    {
+        "type": "Suspicious Path",
+        "ip": "10.0.0.5",
+        "details": "10.0.0.5 accessed suspicious path: /admin"
+    },
+    {
+        "type": "High Traffic",
+        "ip": "192.168.1.10",
+        "details": "High traffic detected from 192.168.1.10 (6 requests)"
+    },
+    {
+        "type": "Server Errors",
+        "ip": "10.0.0.5",
+        "details": "Multiple server errors caused by 10.0.0.5 (2 errors)"
+    }
+]
